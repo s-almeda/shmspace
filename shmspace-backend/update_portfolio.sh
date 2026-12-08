@@ -112,9 +112,10 @@ git push
 # --- 3. Update the server -------------------------------------------------------
 echo "🚀 Updating server..."
 ssh "$SERVER" << 'ENDSSH'
+set -e
 cd /root/shmspace/shmspace-backend
 git pull
-pm2 restart my-app
+pm2 restart arts
 echo "✅ Server updated and restarted"
 ENDSSH
 
