@@ -70,7 +70,7 @@ love,
 shmax
 
 ## For acebee
-Dearest ace and isabel,
+dearest ace and isabel,
 MERRY CHRISTMAS!!
 we've loved hanging out with you so much this year and hope that we get to hang out with you next year too even though we moved to new york... uhuu.... 
 thank you for having me (shm) in your beautiful acebeepartment and feeding me sausages and eggs and sweet treats 🥺❤️
@@ -84,7 +84,7 @@ max: no, like founder, like founder on the shore.
 Google's AI Overview: "As a verb, **founder** (prounouced /ˈfaʊn.dər/) mainly means to fail completely or sink---whether that's a ship going under or a plan collapsing."
 shm: oh ok. i learned something today
 flounder on the shore: hey did someone call? did someone need something
-max: AAAAAAAAAAAAAAAAAAAH
+shmax: AAAAAAAAAAAAAAAAAAAH
 
 love,
 shmax

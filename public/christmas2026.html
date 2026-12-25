@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="https://unpkg.com/xp.css" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" type="text/css" href="/css/styles.css" />
+  <script src="/loader.js" defer></script>
 
   <style>
     body {
@@ -38,6 +39,12 @@
       box-sizing: border-box;
       overflow: visible;
     }
+
+    /* While assets load, the window shows #loading-body (a progress bar);
+       loader.js swaps it for the real #main-body on window load. */
+    #loading-body { text-align: center; }
+    #loading-body fieldset { width: 100%; max-width: 440px; }
+    #loading-body progress { width: 100%; max-width: 400px; }
 
     .card-container {
       perspective: 1000px;
@@ -243,7 +250,16 @@
       </div> -->
     </div>
 
-    <div class="window-body">
+    <!-- shown while assets load; loader.js swaps it for #main-body on window load -->
+    <div class="window-body" id="loading-body">
+      <fieldset>
+        <legend style="text-align:left;"> now loading...</legend>
+        <div style="margin: 20px 0 20px; text-align: center;">...shm is preparing your card... please wait warmly...</div>
+        <progress id="loader-progress" max="100" value="0"></progress>
+      </fieldset>
+    </div>
+
+    <div class="window-body" id="main-body" style="display: none;">
       <div class="card-container">
         <div class="card-flipper" id="cardFlipper">
           <div class="card-front">
