@@ -16,6 +16,14 @@ We also just got aNOTHER FRIHETEN COUCH (just like the couch that was in isaacma
 love, 
 shmax
 
+## For felli
+dearest felli/felly/feilea/pheleighckynne <-- this is what your name might be if you were named by a suburban american white woman in 2019
+HAPPY HOLIDAY TIME! We are wishing you a happy new year filled with great fortune and creative energy, + lots of time to recharge your energy with rest, eating delicious food, petting soft & friendly animals (dogs, cats, possums, etc), and making/looking at hilarious/thought-provoking memes and art. I'm so grateful that we got to become friends this year!! It was really fun to row a canoe down the Russian River together, yap, and exchange memes. I hope norway is not too cold and also that we will get to hang out in the new year too. We just got an IKEA FRIHETEN couch with a pullout bed, so you've got a place to crash with us on Roosevelt Island if you ever wanna come visit NYC! In the meantime, we will keep petting the Felly Mii on our Tomodachi Island and feeding him digital foods lol.
+
+your friends,
+shmax ❤️
+
+
 
 ## For cat
 dear cat,
