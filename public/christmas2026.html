@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
   <title>shmspace - you've got a message!</title>
-
-  <link href="https://fonts.googleapis.com/css?family=Fira+Sans" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/xp.css" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" type="text/css" href="/css/styles.css" />
@@ -84,6 +85,11 @@
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
       overflow: hidden;
+      font-family: "Comic Relief", 'Comic Sans MS', 'Arial', system-ui, sans-serif !important;
+      text-align: left; 
+      font-size: 14px; 
+      line-height: 1.4; 
+
     }
 
     .card-back {
@@ -235,7 +241,6 @@
       .card-back {
         padding: 12px;
         font-size: 12px;
-        font-family: 'Comic Sans MS', 'Arial', sans-serif !important;
       }
     }
   </style>
@@ -260,7 +265,7 @@
     <div class="window-body" id="loading-body">
       <fieldset>
         <legend style="text-align:left;">now loading...</legend>
-        <div style="margin: 20px 0 20px; text-align: center;">...shmax are preparing your card... please wait warmly... (and maybe turn your phone to landscape orientation!)</div>
+        <div style="margin: 20px 0 20px; text-align: center;">...shmax are preparing your card... please wait warmly...</div>
         <progress id="loader-progress" max="100" value="0"></progress>
       </fieldset>
     </div>
@@ -272,7 +277,7 @@
             <img src="/images/chirpstmas_card_2026.png" alt="Christmas Message Card" class="card">
             <img src="/images/clicktoflip.png" alt="Click to flip" class="click-to-flip">
           </div>
-          <div class="card-back" id="messageContent" style="text-align: left; font-family: 'Comic Sans MS', cursive; font-size: 14px; line-height: 1.4; white-space: pre-wrap;"></div>
+          <div class="card-back" id="messageContent" style="white-space: pre-wrap;"></div>
         </div>
       </div>
     </div>

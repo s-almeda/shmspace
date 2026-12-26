@@ -1,8 +1,78 @@
-## DEAR TIFFANY: THIS IS YOUR ARG. GO TO THIS URL TO GET YOUR CHRISTMAS MESSAGE: 
+## DEAR TIFFANY: HERE IT IS. THIS IS YOUR ARG!!! Your christmas message is NOT HERE on THIS website... it must be on someone ELSE'S... ljkkjomh26
 
 ## For tiff
 dear tiff:
 you know what you have to do
+love,
+shmax
+
+## For cormorant
+dear barrett and jasmine,
+MERRY CHRISTMAS and HAPPY NEW YEAR!! it was a lot of fun hanging out when we were in the bay last time and we are looking forward to doing it again sometime soon.
+we hope your holiday encounter sequence has been well calibrated to the target difficulty level and other desired player experience characteristics and that you were given lots of jeans for your respective horses (both *like this* type jeans AND *like that* type jeans)
+shm: wow i don't know what all that's about but uhhh thanks for being our awesome friends!!! it's been so fun hanging out with u guyz this year and I hope we get to hang out next year too even though we moved to new yawk. 
+We also just got aNOTHER FRIHETEN COUCH (just like the couch that was in isaacmaxpartment) so if you're ever inclined to come visit NYC, you've got a place to stay! 
+
+love, 
+shmax
+
+
+## For cat
+dear cat,
+wishing you a MERRY CHRISTMAS and HAPPY NEW YEAR from the superposition of places we live (nyc berkeley nj columbus...) to the superposition of places you live (not totally sure what all these are but congrats on adding norway??)
+looking forward acutely to the next time we are colocated and can yap about the absolute state of the situation
+
+shm: thank you for letting us hang out at your house and yap and drink all ur sparkling water and bringing me dissertation cake and being our awesome friiieeennnnddd! 
+
+we just got an IKEA FRIHETEN couch with a pullout bed!! So if you find yourself in NYC, you've got a place to crash on Roosevelt Island, ok! ;D
+
+love, 
+shmax ❤️
+
+
+## For nic
+dear nic,
+HAPPY NEW YEAR from the east coast outpost of the whole increasingly distributed spruce situation. hows it goin over where you are is the aurora borealis localized entirely within your kitchen? is this one of the months where the sun doesnt happen because the elves are too busy eating it. we are hoping that we get a chance to come over there real soon and verify the elf situation firsthand
+a second friheten has hit the house at cornell tech if you ever wanna drop by for a few :3
+say hi to freyja and elin for me (<- max said this part idk if shm has talked to our other icelanders much yet i bet theyd get along tho)
+shm: YEAH!! halló ICELANDERS!!!!! i hope the winter is not too cold and that it is festive and cosy with lots of time to rest and have fun and eat delicious fish and stuff :3 
+hopper and anya (our rabbits): are their rabbits in iceland. say hi to the icelandic rabbits for us. in lieu of rabbits maybe say hi to the reindeer (we googled it and apparently there are reindeer there, imported from norway)
+HAPPY HOLIDAYS ❤️
+
+from,
+shmax 
+
+
+
+## For jjyc
+hi john!
+MERRY CHRISTMAS and HAPPY NEW YEAR from the shmax household (including the rabbits, hopper and anya! they told us to say hi to your cats and tell them happy holidays, too.) 
+we hope that you and GaWoo have a relaxing break and an awesome new year, with lots of time to rest, eat yummy food, and enjoy music/art! looking forward to talking again in 2027! :3
+
+your friends,
+shmax
+
+## For sophia
+dear holiday.phia,
+Happy Holiday Time! We hope you're getting lots of time to rest and relax and hammock time.
+This holiday season we are so grateful and privileged to be in the position where we get to hang out with you and be inspired by u. :3 
+It's been so much fun to hang out this year!! In many places all around the globe! It gives me much hope that we will get to hang out next year too, even though we are in NYC, and you are in CA... (for now...!?!?!? hehehe time will tell) 
+Regardless, we're really so grateful for all the ways our collective ~~insanity~~ creativity and resonance with one another's *visions* have brought us together to do great, rewarding, and fun work/art with each other. Thank you for all of the thoughtful & delightful words you've given (to us, as gifts; and to our communities, through your writing and putting yourself out there!) And I (shm) must thank you for my awesome scarf that has been protecting me from the Roosevelt Island winds!! dang does it get hwindy over here. that's why they call it the windy city after all
+shm: what city is the windy city
+max: chicago
+shm: oh that's what I thought but i said it anyway
+we just got an IKEA FRIHETEN couch with a pullout bed!! so if you ever wanna come visit us in our windy city (nyc)---you've got a place to crash!
+
+sincerely,
+shmax
+
+
+## For samia
+DEAREST SAMIA ADING,
+merry christmas and happy new year!! 
+I (shm) am writing this in the CMH airport in Columbus, Ohio. (Max is sitting next to me) We hope that you are having a lovely and relaxing holiday with LOTS of time to rest and let the amazing creative idea juices in ur brilliant mind recharge/swirl around. I'm so amazed and inspired by everything you've been able to accomplish in such a short amount of time (personally, academically, as a leader/member of our research/creative communities)---I'm so grateful to have gotten to witness it, and I bet it must be a lot to process, too! my holiday wish is that you are eating delicious foods and resting in a cozy environment protected from the ohio cold with soft blankets and such. I also feel so grateful for all the time we got to spend together this year (in different parts of the world, too! California and Detroit and London!!), and am filled with hope that we will get to hang out in 2027, too! 
+we just got an IKEA FRIHETEN couch with a pullout bed!! So if you find yourself in NYC, you've got a place to stay on Roosevelt Island whenever you want! ;D
+
 love,
 shmax
 
@@ -57,7 +127,6 @@ shmax
 
 
 
-
 ## For janeguh
 dearest Kuya Teguh & Ate Jane,
 Is your canonical ship name janeguh or tegane or something else? xD ok anyway MERRY CHRISTMAS and a happy new year!! 
@@ -104,13 +173,11 @@ shm: do you want to say anything else to isaac? :3
 max: yes hmm i think i will say thanks for letting us crash in the room where we lived and also still kind of live haha. also i am hoping you are enjoying having those boxes we think its cool that you have those boxes MERRY CHRISTMAS
 shm: yeah yeah thanks for having us! I hope that you successfully move out soon and that it's not too much trouble and please let us know if we can help. but also if you never move out and then we come back and stay with you again i would also like that so I guess I'm a bit conflicted lol MERRY CHRISTMAS
 
-
-
 love,
 shmax ❤️
 
 P.S.
-As you may have seen, we just got ANOTHER FRIHETEN with the pullout bed thingy!! so if you're ever inclined to visit NYC you've also got a potentially somewhat familiar situation to stay in ;D except also there will be rabbits
+As you may have seen, we just got ANOTHER FRIHETEN with the pullout bed thingy!! so if you're ever inclined to visit NYC you've also got a potentially somewhat familiar situation to stay in, on a familiar couch with familiar creatures except also there will be rabbits!! :D
 
 
 
